@@ -1,0 +1,11 @@
+# Node / Vite
+node_modules/
+dist/
+vite.config.ts
+
+# Logs & OS files
+*.log
+.DS_Store
+
+# Environment
+.env
