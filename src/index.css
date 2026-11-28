@@ -4,7 +4,7 @@
 
 @layer base {
   body {
-    @apply bg-slate-50 text-slate-900;
+    @apply bg-[#1e1b4b] text-[#e0e7ff];
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   }
 }

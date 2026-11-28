@@ -18,7 +18,7 @@ const AppContent: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+    <div className="min-h-screen flex flex-col bg-[#1e1b4b] text-[#e0e7ff]">
       {/* App Header with Project Switcher & Brief Modal */}
       <Header onLoadDemoScript={handleLoadDemoScript} />
 
@@ -34,7 +34,7 @@ const AppContent: React.FC = () => {
       </main>
 
       {/* Footer */}
-      <footer className="bg-white border-t border-slate-200 mt-auto py-6">
+      <footer className="bg-[#1e1b4b] border-t border-slate-200 mt-auto py-6">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <div className="flex items-center gap-3">
             <span className="font-semibold text-slate-700">
